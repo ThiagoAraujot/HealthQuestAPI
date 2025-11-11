@@ -262,3 +262,54 @@ Cria todas as tabelas:
 
 ### `V2__SEED.sql`
 Insere dados iniciais.
+
+---
+
+## 👥 Contribuidores
+
+Este projeto foi desenvolvido por:
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/thiagoAraujot">
+        <img src="https://github.com/thiagoAraujot.png" width="100px;" alt="Contribuidor 1"/><br>
+        <sub><b>Thiago Araujo - RM553477</b></sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Victor-Otsuga">
+        <img src="https://github.com/Victor-Otsuga.png" width="100px;" alt="Contribuidor 2"/><br>
+        <sub><b>Victor Augusto - RM553518</b></sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Vikcarvalhos">
+        <img src="https://github.com/Vikcarvalhos.png" width="100px;" alt="Contribuidor 3"/><br>
+        <sub><b>João Viktor - RM552613</b></sub>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/dianainocencio">
+        <img src="https://github.com/dianainocencio.png" width="100px;" alt="Contribuidor 4"/><br>
+        <sub><b>Diana Letícia - RM553562</b></sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/vitordmoura">
+        <img src="https://github.com/vitordmoura.png" width="100px;" alt="Contribuidor 5"/><br>
+        <sub><b>Vitor Moura - RM553806</b></sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/lucas-reis-diniz">
+        <img src="https://github.com/lucas-reis-diniz.png" width="100px;" alt="Contribuidor 6"/><br>
+        <sub><b>Lucas Reis - RM552838</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
